@@ -1,0 +1,128 @@
+2026-04-10 14:37:26 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: biquge)
+2026-04-10 14:37:26 [scrapy.utils.log] INFO: Versions:
+{'lxml': '5.3.0',
+ 'libxml2': '2.13.9',
+ 'cssselect': '1.2.0',
+ 'parsel': '1.10.0',
+ 'w3lib': '2.3.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, '
+           '19:09:58) [MSC v.1929 64 bit (AMD64)]',
+ 'pyOpenSSL': '25.3.0 (OpenSSL 3.5.5 27 Jan 2026)',
+ 'cryptography': '46.0.3',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-04-10 14:37:26 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-04-10 14:37:26 [scrapy.extensions.telnet] INFO: Telnet Password: 9506b4f9765b0d43
+2026-04-10 14:37:26 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-04-10 14:37:26 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'biquge',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 1,
+ 'DOWNLOAD_DELAY': 1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'log.log',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'biquge.spiders',
+ 'SPIDER_MODULES': ['biquge.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/138.0.0.0 Safari/138.0.0.0'}
+2026-04-10 14:37:26 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-04-10 14:37:26 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-04-10 14:37:26 [scrapy.middleware] INFO: Enabled item pipelines:
+['biquge.pipelines.NovelPipeline']
+2026-04-10 14:37:26 [scrapy.core.engine] INFO: Spider opened
+2026-04-10 14:37:26 [biquge_book] INFO: Pipeline启动，准备保存小说章节
+2026-04-10 14:37:26 [biquge_book] INFO: 创建目录: novel
+2026-04-10 14:37:26 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-04-10 14:37:26 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-04-10 14:37:29 [tldextract.cache] WARNING: unable to cache publicsuffix.org-tlds.{'urls': ('https://publicsuffix.org/list/public_suffix_list.dat', 'https://raw.githubusercontent.com/publicsuffix/list/master/public_suffix_list.dat'), 'fallback_to_snapshot': True} in D:\tools\anaconda\Lib\site-packages\tldextract\.suffix_cache\publicsuffix.org-tlds\de84b5ca2167d4c83e38fb162f2e8738.tldextract.json. This could refresh the Public Suffix List over HTTP every app startup. Construct your `TLDExtract` with a writable `cache_dir` or set `cache_dir=None` to silence this warning. [WinError 5] 拒绝访问。: 'D:\\tools\\anaconda\\Lib\\site-packages\\tldextract\\.suffix_cache'
+2026-04-10 14:37:31 [biquge_book] INFO: 正在解析目录页: https://www.biquge365.net/newbook/83621/
+2026-04-10 14:37:31 [biquge_book] INFO: 共找到 4227 个章节
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 1 章链接: https://www.biquge365.net/chapter/83621/81448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 2 章链接: https://www.biquge365.net/chapter/83621/91448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 3 章链接: https://www.biquge365.net/chapter/83621/02448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 4 章链接: https://www.biquge365.net/chapter/83621/12448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 5 章链接: https://www.biquge365.net/chapter/83621/22448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 6 章链接: https://www.biquge365.net/chapter/83621/32448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 7 章链接: https://www.biquge365.net/chapter/83621/42448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 8 章链接: https://www.biquge365.net/chapter/83621/52448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 9 章链接: https://www.biquge365.net/chapter/83621/62448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 提取到第 10 章链接: https://www.biquge365.net/chapter/83621/72448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 已达到最大爬取章节数 10，停止提取新章节
+2026-04-10 14:37:31 [biquge_book] INFO: 正在解析第 1 章: https://www.biquge365.net/chapter/83621/81448223.html
+2026-04-10 14:37:31 [biquge_book] INFO: 第 1 章内容提取完成，标题: 1.第1章 八百年后
+2026-04-10 14:37:31 [biquge_book] INFO: [1/10] 已写入: 1.第1章 八百年后.txt
+2026-04-10 14:37:33 [biquge_book] INFO: 正在解析第 10 章: https://www.biquge365.net/chapter/83621/72448223.html
+2026-04-10 14:37:33 [biquge_book] INFO: 第 10 章内容提取完成，标题: 10.第10章 三十六条经脉
+2026-04-10 14:37:33 [biquge_book] INFO: [2/10] 已写入: 10.第10章 三十六条经脉.txt
+2026-04-10 14:37:34 [biquge_book] INFO: 正在解析第 9 章: https://www.biquge365.net/chapter/83621/62448223.html
+2026-04-10 14:37:34 [biquge_book] INFO: 第 9 章内容提取完成，标题: 9.第9章 三年前的真相
+2026-04-10 14:37:34 [biquge_book] INFO: [3/10] 已写入: 9.第9章 三年前的真相.txt
+2026-04-10 14:37:36 [biquge_book] INFO: 正在解析第 8 章: https://www.biquge365.net/chapter/83621/52448223.html
+2026-04-10 14:37:36 [biquge_book] INFO: 第 8 章内容提取完成，标题: 8.第8章 武市
+2026-04-10 14:37:36 [biquge_book] INFO: [4/10] 已写入: 8.第8章 武市.txt
+2026-04-10 14:37:37 [biquge_book] INFO: 正在解析第 7 章: https://www.biquge365.net/chapter/83621/42448223.html
+2026-04-10 14:37:37 [biquge_book] INFO: 第 7 章内容提取完成，标题: 7.第7章 天心剑法
+2026-04-10 14:37:37 [biquge_book] INFO: [5/10] 已写入: 7.第7章 天心剑法.txt
+2026-04-10 14:37:38 [biquge_book] INFO: 正在解析第 6 章: https://www.biquge365.net/chapter/83621/32448223.html
+2026-04-10 14:37:38 [biquge_book] INFO: 第 6 章内容提取完成，标题: 6.第6章 林泞姗
+2026-04-10 14:37:38 [biquge_book] INFO: [6/10] 已写入: 6.第6章 林泞姗.txt
+2026-04-10 14:37:40 [biquge_book] INFO: 正在解析第 5 章: https://www.biquge365.net/chapter/83621/22448223.html
+2026-04-10 14:37:40 [biquge_book] INFO: 第 5 章内容提取完成，标题: 5.第5章 龙象般若
+2026-04-10 14:37:40 [biquge_book] INFO: [7/10] 已写入: 5.第5章 龙象般若.txt
+2026-04-10 14:37:41 [biquge_book] INFO: 正在解析第 4 章: https://www.biquge365.net/chapter/83621/12448223.html
+2026-04-10 14:37:41 [biquge_book] INFO: 第 4 章内容提取完成，标题: 4.第4章 时空秘典
+2026-04-10 14:37:41 [biquge_book] INFO: [8/10] 已写入: 4.第4章 时空秘典.txt
+2026-04-10 14:37:42 [biquge_book] INFO: 正在解析第 3 章: https://www.biquge365.net/chapter/83621/02448223.html
+2026-04-10 14:37:42 [biquge_book] INFO: 第 3 章内容提取完成，标题: 3.第3章 黄极境
+2026-04-10 14:37:42 [biquge_book] INFO: [9/10] 已写入: 3.第3章 黄极境.txt
+2026-04-10 14:37:44 [biquge_book] INFO: 正在解析第 2 章: https://www.biquge365.net/chapter/83621/91448223.html
+2026-04-10 14:37:44 [biquge_book] INFO: 第 2 章内容提取完成，标题: 2.第2章 开启神武印记
+2026-04-10 14:37:44 [biquge_book] INFO: [10/10] 已写入: 2.第2章 开启神武印记.txt
+2026-04-10 14:37:44 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-04-10 14:37:44 [biquge_book] INFO: Pipeline关闭，共保存 10 章到 novel/ 目录
+2026-04-10 14:37:44 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 5060,
+ 'downloader/request_count': 11,
+ 'downloader/request_method_count/GET': 11,
+ 'downloader/response_bytes': 179129,
+ 'downloader/response_count': 11,
+ 'downloader/response_status_count/200': 11,
+ 'elapsed_time_seconds': 17.455067,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 4, 10, 6, 37, 44, 290149, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 891278,
+ 'httpcompression/response_count': 11,
+ 'item_scraped_count': 10,
+ 'items_per_minute': 35.294117647058826,
+ 'log_count/INFO': 56,
+ 'log_count/WARNING': 1,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 38.82352941176471,
+ 'scheduler/dequeued': 11,
+ 'scheduler/dequeued/memory': 11,
+ 'scheduler/enqueued': 11,
+ 'scheduler/enqueued/memory': 11,
+ 'start_time': datetime.datetime(2026, 4, 10, 6, 37, 26, 835082, tzinfo=datetime.timezone.utc)}
+2026-04-10 14:37:44 [scrapy.core.engine] INFO: Spider closed (finished)

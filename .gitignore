@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs (downloaded media files)
+*.mp4
+*.mp3
+*.m4s
+*.ts
+*.avi
+
+# Test screenshots & temp images
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Databases
+*.db
+*.sqlite
+
+# Scrapy artifacts
+feeds/
+*.csv
+
+# WorkBuddy
+.workbuddy/
+
+# Environment
+.env

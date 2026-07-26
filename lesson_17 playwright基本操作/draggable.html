@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>拖拽滑块</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            background-color: #f0f0f0;
+        }
+
+        #slider {
+            width: 100px;
+            height: 100px;
+            background-color: #4CAF50;
+            position: absolute;
+            left: 0;
+            top: 0;
+            cursor: grab;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        #slider:active {
+            cursor: grabbing;
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div id="slider"></div>
+
+    <script>
+        const slider = document.getElementById('slider');
+        let isDragging = false;
+        let offsetX = 0;
+        let offsetY = 0;
+
+        // 鼠标按下时开始拖拽
+        slider.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            // 计算鼠标点击位置相对于滑块左上角的偏移
+            offsetX = e.clientX - slider.offsetLeft;
+            offsetY = e.clientY - slider.offsetTop;
+        });
+
+        // 鼠标移动时更新滑块位置
+        document.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+
+            let newX = e.clientX - offsetX;
+            let newY = e.clientY - offsetY;
+
+            // 限制滑块不超出视窗
+            const maxX = window.innerWidth - slider.offsetWidth;
+            const maxY = window.innerHeight - slider.offsetHeight;
+
+            newX = Math.max(0, Math.min(newX, maxX));
+            newY = Math.max(0, Math.min(newY, maxY));
+
+            slider.style.left = newX + 'px';
+            slider.style.top = newY + 'px';
+        });
+
+        // 鼠标松开时停止拖拽
+        document.addEventListener('mouseup', () => {
+            isDragging = false;
+        });
+    </script>
+</body>
+</html>

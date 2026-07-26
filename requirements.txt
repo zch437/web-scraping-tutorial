@@ -1,0 +1,36 @@
+# ==========================================
+# 网络爬虫系统教程 - 统一依赖
+# 覆盖 34 课所有技术栈
+# ==========================================
+
+# HTTP 请求
+requests>=2.31
+aiohttp>=3.9
+
+# HTML 解析
+lxml>=5.1
+beautifulsoup4>=4.12
+
+# 浏览器自动化
+playwright>=1.45
+
+# Scrapy 框架
+scrapy>=2.11
+scrapy-redis>=0.7
+itemadapter>=0.9
+
+# Redis（分布式爬虫用）
+redis>=5.0
+
+# OCR 验证码识别
+ddddocr>=1.0
+Pillow>=10.3
+
+# 字体解析
+fonttools>=4.53
+
+# 图像处理
+opencv-python>=4.9
+
+# 工具
+tqdm>=4.66
